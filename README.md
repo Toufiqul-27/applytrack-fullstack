@@ -1,6 +1,8 @@
 # ApplyTrack — Job Application Manager
 
-A responsive **full-stack** job application tracker with real accounts, PostgreSQL persistence and a midnight-violet React dashboard. Built as a practical entry-level software engineering portfolio project.
+Track applications from submission to offer in a React dashboard. The Express API stores each user's applications in PostgreSQL and scopes searches, edits and status changes to that account.
+
+[Run locally](#quick-start) · [API endpoints](#api-endpoints) · [Run the checks](#checks)
 
 ## Features
 
